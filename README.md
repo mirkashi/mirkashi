@@ -1,112 +1,116 @@
-<a id="top"></a>
-
 <div align="center">
 
-<!-- ── HERO ─────────────────────────────────────────────────────────────── -->
-<img src="./assets/hero.svg" width="100%" alt="Mir Kashif — full-stack developer in Islamabad, Pakistan. A dark terminal card, a mountain skyline and the words Build. Learn. Grow." />
-
-<br />
-
-<!-- CTA buttons: real SVG pills, each one a link -->
-<a href="https://looplord.vercel.app/"><img src="./assets/btn-portfolio.svg" height="46" alt="Portfolio — looplord.vercel.app" /></a>
-&nbsp;
-<a href="https://github.com/mirkashi"><img src="./assets/btn-github.svg" height="46" alt="GitHub — @mirkashi" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mir-kashif-28987428b"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn — Mir Kashif" /></a>
-&nbsp;
-<a href="mailto:mirkashi111@gmail.com"><img src="./assets/btn-email.svg" height="46" alt="Email — mirkashi111@gmail.com" /></a>
-
-<br />
-
-<sub><b>Full-stack developer</b> · Islamabad, Pakistan · <a href="#-studio--bitsandbytesdude">studio work</a> · <a href="#-github-pulse">github pulse</a> · <a href="#-reach-me">contact</a></sub>
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · mirkashi</sub></p>
+<h1>Loop Lord</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Code Alchemist | Loop Loard | MERN ✦ Full Stack ✦ Digital Architect | 
+Founder at @BITSANDBYTESDUDE</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Islamabad,pakistan · Building at @BITSANDBYTESDUDE</sub></p>
+<p><a href="https://github.com/mirkashi">GitHub</a> &nbsp;·&nbsp; <a href="https://bitsandbytesdude.vercel.app/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/LoopLord10">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/138784444?u=846138701c2271970a8297bd0144a93886c32f91&amp;v=4" width="180" alt="Loop Lord GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-<!-- ── 01 · ABOUT ───────────────────────────────────────────────────────── -->
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 29 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>1,547 contributions · 205 active days</p></td>
+</tr>
+</table>
 
-<img src="./assets/about.svg" width="100%" alt="About Mir Kashif: a full-stack developer who designs and builds responsive products end to end, with a terminal panel showing whoami, role, location and status, plus the four focus areas — web development, problem solving, continuous learning and open to opportunities." />
+<p><sub>Code Alchemist | Loop Loard | MERN ✦ Full Stack ✦ Digital Architect | 
+Founder at @BITSANDBYTESDUDE</sub></p>
 
----
+<h2>Proof at a glance</h2>
 
-<!-- ── 02 · STACK ───────────────────────────────────────────────────────── -->
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>19</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>29</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>1,547</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>50</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack in three layers — Frontend and UI: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap, Sass. Backend and data: Node.js, Express, MongoDB, PostgreSQL, MySQL, Python. Tools and delivery: Git, GitHub, VS Code, Figma, Vercel, Netlify, Docker, three.js." />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Loop Lord GitHub proof metrics" />
+</picture>
+</p>
 
----
+<h2>Selected work</h2>
 
-<!-- ── 03 · SELECTED PROJECTS ───────────────────────────────────────────── -->
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&repos=mirkashi%2FAI-Chatbot-Using-LLM-Public%2Cmirkashi%2Fc-Program%2Cmirkashi%2Fsolr-blog&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&repos=mirkashi%2FAI-Chatbot-Using-LLM-Public%2Cmirkashi%2Fc-Program%2Cmirkashi%2Fsolr-blog&v=recruiter-projects-1&mode=dark" width="100%" alt="Loop Lord selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/mirkashi/AI-Chatbot-Using-LLM-Public">AI-Chatbot-Using-LLM-Public</a></h3>
+<p>A selected public project.</p>
+<p><sub>Jupyter Notebook · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/mirkashi/AI-Chatbot-Using-LLM-Public">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<img src="./assets/projects-head.svg" width="100%" alt="Selected projects — five featured builds from sixteen public repositories." />
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/mirkashi/c-Program">c-Program</a></h3><p>In This Repository there is only c++ program file uploaded.</p><p><sub>C++ · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/BITSANDBYTESDUDE/solr-blog">solr-blog</a></h3><p>this is solar wb</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-<a href="https://looplord.vercel.app/"><img src="./assets/card-looplord.svg" width="100%" alt="Loop Lord — the flagship portfolio: animated sections, project showcase, testimonials and a direct contact flow." /></a>
+<h2>Technical toolkit</h2>
 
-<a href="https://smart-profits-ruddy.vercel.app"><img src="./assets/card-smart-profits.svg" width="100%" alt="Smart Profits — a business finance SaaS with registration, an advisor flow and a scenario simulator, built with TypeScript and Next.js." /></a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Loop Lord technology stack" />
+</picture>
+</p>
 
-<a href="https://sitepulse-rho.vercel.app"><img src="./assets/card-sitepulse.svg" width="100%" alt="SitePulse — a website health audit engine that crawls any public URL and returns evidence-based scores for performance, SEO, accessibility and security. Next.js 14, Express, Playwright, SSE, MongoDB." /></a>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>44% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>42% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-<a href="https://github.com/BITSANDBYTESDUDE/ActionDoc-AI"><img src="./assets/card-actiondoc.svg" width="100%" alt="ActionDoc AI — AI document intelligence that extracts tasks, owners and deadlines from business documents as suggestions a human approves. TypeScript, Next.js, pdf.js, Zod." /></a>
+<h2>Consistency signal</h2>
 
-<a href="https://github.com/BITSANDBYTESDUDE/9T-Angle-Management"><img src="./assets/card-9t-angle.svg" width="100%" alt="9T-Angle Operations — an agency management platform for tasks, targets, attendance and performance with a weighted scoring engine. Next.js 16, React 19, Express 5, MongoDB, Recharts." /></a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F138784444%3Fu%3D846138701c2271970a8297bd0144a93886c32f91%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Loop Lord contribution activity" />
+</picture>
+</p>
 
-<img src="./assets/archive.svg" width="100%" alt="The rest of the public repositories — studio builds including PDF Contact Extractor, ReportHub, SmartOrderReader, Solar Expert and DevToolkit, plus personal builds including Barber Master, AquaGrow, JavaScript Course, AI Chatbot, Weather App, Food Restaurant, Gym Website, Paksky Wings, Headphone Web, Shoe Store and 3D Flip Card." />
+<hr />
 
----
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/mirkashi">GitHub</a><br /><a href="https://bitsandbytesdude.vercel.app/">Website</a><br /><a href="https://x.com/LoopLord10">X</a></td>
+</tr>
+</table>
 
-<!-- ── 04 · CONTRIBUTION GRID ───────────────────────────────────────────── -->
-
-<img src="./assets/contrib.svg" width="100%" alt="Contribution grid for the last twelve months: 1,512 contributions, a longest streak of 26 days, 10-day current streak, 193 active days and a best day of 93 contributions." />
-
----
-
-<!-- ── 05 · GITHUB PULSE ────────────────────────────────────────────────── -->
-
-<a id="-github-pulse"></a>
-
-<img src="./assets/pulse.svg" width="100%" alt="GitHub pulse — 16 public repositories, 20 stars, 45 followers and 1.5k contributions in the last twelve months, with links to the live contribution grid and activity graph, plus the language mix across 28 public repositories: TypeScript 10, JavaScript 5, CSS 4, HTML 4, C++, Jupyter Notebook, SCSS, Shell and Python." />
-
----
-
-<!-- ── STUDIO ───────────────────────────────────────────────────────────── -->
-
-<a id="-studio--bitsandbytesdude"></a>
-
-<a href="https://github.com/BITSANDBYTESDUDE"><img src="./assets/studio.svg" width="100%" alt="BITSANDBYTESDUDE — a forward-thinking software studio with ten repositories; Mir Kashif is a contributor on nine of them." /></a>
-
----
-
-<!-- ── 06 · REACH ME ────────────────────────────────────────────────────── -->
-
-<a id="-reach-me"></a>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/closing.svg" width="100%" alt="Build. Learn. Grow. Same person, bigger dreams. Mir Kashif, @mirkashi, full-stack developer, Islamabad, Pakistan — open to freelance work, collaboration and full-time roles." />
-
-<div align="center">
-
-<a href="https://github.com/mirkashi"><b>GitHub</b></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/mir-kashif-28987428b"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="https://looplord.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-<a href="mailto:mirkashi111@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://x.com/LoopLord10"><b>X / Twitter</b></a>
-
-<br /><br />
-
-<sub>The flat version you're reading ships with a 3D one — a WebGL hero, tilt-reactive project cards and a live terminal →
-<a href="profile-site/index.html"><b>profile-site/index.html</b></a></sub>
-
-<br /><br />
-
-<sub><b>Build. Learn. Grow.</b> — same person, bigger dreams.</sub>
-
-<br />
-
-<sub><a href="#top">back to top ↑</a></sub>
-
-<br /><br />
-
-<sub>Artwork is generated from source, not a badge service — see <a href="tools/readme-art">tools/readme-art</a>. Figures refreshed from the GitHub API on 2026-10-02.</sub>
-
-</div>
+<p align="center"><sub>Loop Lord · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
