@@ -1,112 +1,57 @@
-<a id="top"></a>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Loop Lord</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mirkashi"><img src="https://www.gitskins.com/api/section/stats?username=mirkashi&theme=github-dark&mode=dark" alt="mirkashi's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=mirkashi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="mirkashi's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=mirkashi&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mirkashi&theme=github-dark&mode=dark" alt="Loop Lord's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&mode=dark" alt="mirkashi's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=mirkashi&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<!-- ── HERO ─────────────────────────────────────────────────────────────── -->
-<img src="./assets/hero.svg" width="100%" alt="Mir Kashif — full-stack developer in Islamabad, Pakistan. A dark terminal card, a mountain skyline and the words Build. Learn. Grow." />
-
-<br />
-
-<!-- CTA buttons: real SVG pills, each one a link -->
-<a href="https://looplord.vercel.app/"><img src="./assets/btn-portfolio.svg" height="46" alt="Portfolio — looplord.vercel.app" /></a>
-&nbsp;
-<a href="https://github.com/mirkashi"><img src="./assets/btn-github.svg" height="46" alt="GitHub — @mirkashi" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mir-kashif-28987428b"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn — Mir Kashif" /></a>
-&nbsp;
-<a href="mailto:mirkashi111@gmail.com"><img src="./assets/btn-email.svg" height="46" alt="Email — mirkashi111@gmail.com" /></a>
-
-<br />
-
-<sub><b>Full-stack developer</b> · Islamabad, Pakistan · <a href="#-studio--bitsandbytesdude">studio work</a> · <a href="#-github-pulse">github pulse</a> · <a href="#-reach-me">contact</a></sub>
-
+  <!---->
 </div>
 
----
-
-<!-- ── 01 · ABOUT ───────────────────────────────────────────────────────── -->
-
-<img src="./assets/about.svg" width="100%" alt="About Mir Kashif: a full-stack developer who designs and builds responsive products end to end, with a terminal panel showing whoami, role, location and status, plus the four focus areas — web development, problem solving, continuous learning and open to opportunities." />
-
----
-
-<!-- ── 02 · STACK ───────────────────────────────────────────────────────── -->
-
-<img src="./assets/stack.svg" width="100%" alt="Tech stack in three layers — Frontend and UI: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap, Sass. Backend and data: Node.js, Express, MongoDB, PostgreSQL, MySQL, Python. Tools and delivery: Git, GitHub, VS Code, Figma, Vercel, Netlify, Docker, three.js." />
-
----
-
-<!-- ── 03 · SELECTED PROJECTS ───────────────────────────────────────────── -->
-
-<img src="./assets/projects-head.svg" width="100%" alt="Selected projects — five featured builds from sixteen public repositories." />
-
-<a href="https://looplord.vercel.app/"><img src="./assets/card-looplord.svg" width="100%" alt="Loop Lord — the flagship portfolio: animated sections, project showcase, testimonials and a direct contact flow." /></a>
-
-<a href="https://smart-profits-ruddy.vercel.app"><img src="./assets/card-smart-profits.svg" width="100%" alt="Smart Profits — a business finance SaaS with registration, an advisor flow and a scenario simulator, built with TypeScript and Next.js." /></a>
-
-<a href="https://sitepulse-rho.vercel.app"><img src="./assets/card-sitepulse.svg" width="100%" alt="SitePulse — a website health audit engine that crawls any public URL and returns evidence-based scores for performance, SEO, accessibility and security. Next.js 14, Express, Playwright, SSE, MongoDB." /></a>
-
-<a href="https://github.com/BITSANDBYTESDUDE/ActionDoc-AI"><img src="./assets/card-actiondoc.svg" width="100%" alt="ActionDoc AI — AI document intelligence that extracts tasks, owners and deadlines from business documents as suggestions a human approves. TypeScript, Next.js, pdf.js, Zod." /></a>
-
-<a href="https://github.com/BITSANDBYTESDUDE/9T-Angle-Management"><img src="./assets/card-9t-angle.svg" width="100%" alt="9T-Angle Operations — an agency management platform for tasks, targets, attendance and performance with a weighted scoring engine. Next.js 16, React 19, Express 5, MongoDB, Recharts." /></a>
-
-<img src="./assets/archive.svg" width="100%" alt="The rest of the public repositories — studio builds including PDF Contact Extractor, ReportHub, SmartOrderReader, Solar Expert and DevToolkit, plus personal builds including Barber Master, AquaGrow, JavaScript Course, AI Chatbot, Weather App, Food Restaurant, Gym Website, Paksky Wings, Headphone Web, Shoe Store and 3D Flip Card." />
-
----
-
-<!-- ── 04 · CONTRIBUTION GRID ───────────────────────────────────────────── -->
-
-<img src="./assets/contrib.svg" width="100%" alt="Contribution grid for the last twelve months: 1,512 contributions, a longest streak of 26 days, 10-day current streak, 193 active days and a best day of 93 contributions." />
-
----
-
-<!-- ── 05 · GITHUB PULSE ────────────────────────────────────────────────── -->
-
-<a id="-github-pulse"></a>
-
-<img src="./assets/pulse.svg" width="100%" alt="GitHub pulse — 16 public repositories, 20 stars, 45 followers and 1.5k contributions in the last twelve months, with links to the live contribution grid and activity graph, plus the language mix across 28 public repositories: TypeScript 10, JavaScript 5, CSS 4, HTML 4, C++, Jupyter Notebook, SCSS, Shell and Python." />
-
----
-
-<!-- ── STUDIO ───────────────────────────────────────────────────────────── -->
-
-<a id="-studio--bitsandbytesdude"></a>
-
-<a href="https://github.com/BITSANDBYTESDUDE"><img src="./assets/studio.svg" width="100%" alt="BITSANDBYTESDUDE — a forward-thinking software studio with ten repositories; Mir Kashif is a contributor on nine of them." /></a>
-
----
-
-<!-- ── 06 · REACH ME ────────────────────────────────────────────────────── -->
-
-<a id="-reach-me"></a>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<img src="./assets/closing.svg" width="100%" alt="Build. Learn. Grow. Same person, bigger dreams. Mir Kashif, @mirkashi, full-stack developer, Islamabad, Pakistan — open to freelance work, collaboration and full-time roles." />
-
-<div align="center">
-
-<a href="https://github.com/mirkashi"><b>GitHub</b></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/mir-kashif-28987428b"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="https://looplord.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-<a href="mailto:mirkashi111@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://x.com/LoopLord10"><b>X / Twitter</b></a>
-
-<br /><br />
-
-<sub>The flat version you're reading ships with a 3D one — a WebGL hero, tilt-reactive project cards and a live terminal →
-<a href="profile-site/index.html"><b>profile-site/index.html</b></a></sub>
-
-<br /><br />
-
-<sub><b>Build. Learn. Grow.</b> — same person, bigger dreams.</sub>
-
-<br />
-
-<sub><a href="#top">back to top ↑</a></sub>
-
-<br /><br />
-
-<sub>Artwork is generated from source, not a badge service — see <a href="tools/readme-art">tools/readme-art</a>. Figures refreshed from the GitHub API on 2026-10-02.</sub>
-
-</div>
+<p align="center"><sub>Loop Lord · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mirkashi">GitSkins</a></sub></p>
